@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discord: The Gathering</title>
+  <meta name="theme-color" content="#0b0813">
+  <meta name="robots" content="noindex"> <!-- arkadaşların yüzü var, arama motorlarına çıkmasın -->
+  <link rel="icon" href="./ikon.png">
+  <style>body{visibility:hidden;background:#0b0813}</style> <!-- style.css gelince açılır -->
+  <script type="module" crossorigin src="./assets/index-B1U9v7qr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CxNU_Tus.css">
+</head>
+<body class="home">
+  <div id="view"></div>
+  <div id="labels"></div>
+
+  <section class="plate foe" id="plate1" aria-label="Rakip"></section>
+  <section class="plate me" id="plate0" aria-label="Sen"></section>
+  <div id="round" aria-label="Tur"></div>
+  <button id="end" type="button">Turu bitir</button>
+  <button id="help" type="button">Menü</button>
+
+  <p id="hint" role="status"></p>
+  <div id="hand" aria-label="Elindeki kartlar"></div>
+  <div id="inspect" hidden></div>
+
+  <div id="cutin" aria-hidden="true"></div>
+  <div id="banner" aria-live="polite"></div>
+  <div id="title" aria-live="polite"></div>
+  <p id="skip">Hızlandırmak için tıkla</p>
+
+  <dialog id="menu"></dialog>
+</body>
+</html>
