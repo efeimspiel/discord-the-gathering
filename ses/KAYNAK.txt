@@ -4,3 +4,12 @@ efekt.mp3 içindeki sesler. Hepsi CC0 (serbest kullanım, isim verme zorunluluğ
   https://opengameart.org/content/100-cc0-sfx-2 ve aynı yazarın diğer sayfaları
 - 50 RPG sound effects, 85 short music jingles (Kenney)  https://opengameart.org/content/50-rpg-sound-effects
 - Magic Spell SFX  https://opengameart.org/content/magic-spell-sfx
+
+vurus.mp3 içindeki sesler. Hepsi CC0, OpenGameArt.org'dan (2026-12-23'te lisans sayfalarına bakıldı):
+- AK: The Free Firearm Sound Library, ak47.ogg  https://opengameart.org/content/the-free-firearm-sound-library
+- Isırık: 7 Eating Crunches  https://opengameart.org/content/7-eating-crunches
+- Krema: Squish Sounds Effects  https://opengameart.org/content/squish-sounds-effects
+- Krema ve su: 40 CC0 water / splash / slime SFX (rubberduck)  https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+- Buhar: Steam Release Sounds  https://opengameart.org/content/steam-release-sounds
+- Motor: Racing Car Engine Sound Loops  https://opengameart.org/content/racing-car-engine-sound-loops
+- Boru: 33 Metal Clang Sounds  https://opengameart.org/content/33-metal-clang-sounds-cast-iron-pans
