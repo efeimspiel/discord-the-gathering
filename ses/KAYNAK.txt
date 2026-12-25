@@ -14,3 +14,6 @@ vurus.mp3 içindeki sesler. Hepsi CC0, OpenGameArt.org'dan (2026-12-23'te lisans
 - Motor: Racing Car Engine Sound Loops  https://opengameart.org/content/racing-car-engine-sound-loops
 - Boru: 33 Metal Clang Sounds  https://opengameart.org/content/33-metal-clang-sounds-cast-iron-pans
 - Durukan'ın sesi: 80 CC0 RPG SFX (rubberduck)  https://opengameart.org/content/80-cc0-rpg-sfx
+
+
+replik-durukan.mp3: Durukan'ın kendi sesi, oyun için kaydetti (2026-12-25).
