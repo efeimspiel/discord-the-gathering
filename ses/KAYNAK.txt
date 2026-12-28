@@ -19,3 +19,5 @@ vurus.mp3 içindeki sesler. Hepsi CC0, OpenGameArt.org'dan (2026-12-23'te lisans
 replik-durukan.mp3: Durukan'ın kendi sesi, oyun için kaydetti (2026-12-25).
 
 film.mp3: alan kapışmasının müziği. Oyunun yukarıdaki şarkılarından kesilmiş bölümler.
+
+arda.mp3: Arda'nın kendi sesi, FNaM2 oyunu için kaydetmişti.
